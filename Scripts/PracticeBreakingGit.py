@@ -32,9 +32,9 @@ ax.scatter(data["production_embedded_in_consumption__tonnes"], data["def_risk_em
 ax.set_xlabel("Production in consumption (tonnes)")
 ax.set_ylabel("Deforestation in consumption (ha)")
 plt.savefig("Visualisations/simple_prod_deforestation_graph_"+region+".png")
-
-# will this show a merge commit?
 #dadada
 
 #lalala
 print("Done")
+
+print("Moving main branch forward to create a merge conflict")
