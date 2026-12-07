@@ -38,3 +38,6 @@ plt.savefig("Visualisations/simple_prod_deforestation_graph_"+region+".png")
 print("Done")
 
 print("Moving main branch forward to create a merge conflict")
+
+
+print("This is a test to see if we can make a draft pull request and then merge it into the main branch")
