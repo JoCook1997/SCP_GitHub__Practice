@@ -31,4 +31,6 @@ ax.set_xlabel("Production in consumption (tonnes)")
 ax.set_ylabel("Deforestation in consumption (ha)")
 plt.savefig("Visualisations/simple_prod_deforestation_graph_"+region+".png")
 
+# will this show a merge commit?
+
 print("Done")
